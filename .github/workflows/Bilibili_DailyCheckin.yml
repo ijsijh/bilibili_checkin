@@ -2,7 +2,7 @@ name: Bilibili Daily Checkin
 
 on:
   schedule:
-    - cron: '0 3 * * *'  # UTC时间每天3点执行(对应CST时间 11:00)
+    - cron: '23 3 * * *'  # UTC时间每天3:23执行(对应CST时间 11:23)
   workflow_dispatch:  # 支持手动触发
 
 jobs:
